@@ -1,0 +1,98 @@
+---
+title: "L'abandonament escolar a Catalunya"
+lang: ca
+toc: false
+format:
+  html:
+    pagetitle: "Abandonament escolar"
+    description-meta: "Informes d'Adrián Zancajo i Carlos Bueno sobre l'abandonament escolar a secundària, a 4t d'ESO, al batxillerat i als cicles formatius de grau mitjà."
+---
+
+```{=html}
+<style>
+.ab-list { list-style: none; padding: 0; margin: 2rem 0 0; }
+.ab-item {
+  display: grid;
+  grid-template-columns: 160px 1fr;
+  gap: 2rem;
+  align-items: start;
+  padding: 2rem 0;
+  border-top: 1px solid #e4e4e4;
+}
+.ab-item:last-child { border-bottom: 1px solid #e4e4e4; }
+.ab-cover img {
+  width: 160px;
+  height: auto;
+  display: block;
+  border: 1px solid #e4e4e4;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  transition: transform 0.15s;
+}
+.ab-cover:hover img { transform: translateY(-2px); }
+.ab-year { font-size: 0.85rem; color: #555; font-variant-numeric: tabular-nums; }
+.ab-item h2.ab-title { font-size: 1.35rem; font-weight: 600; line-height: 1.25; margin: 0.25rem 0 0.5rem; border-bottom: none; padding-bottom: 0; }
+.ab-title .anchorjs-link { display: none; }
+.ab-title a { color: #000; }
+.ab-title a:hover { opacity: 0.6; }
+.ab-authors { margin-bottom: 0.15rem; }
+.ab-venue { color: #555; margin-bottom: 1rem; }
+.ab-pdf {
+  display: inline-block;
+  padding: 0.4rem 0.9rem;
+  border: 1px solid #000;
+  border-radius: 4px;
+  color: #000;
+  font-size: 0.95rem;
+  transition: background 0.15s, color 0.15s;
+}
+.ab-pdf:hover { background: #000; color: #fff !important; }
+@media (max-width: 640px) {
+  .ab-item { grid-template-columns: 110px 1fr; gap: 1.25rem; }
+  .ab-cover img { width: 110px; }
+  .ab-title { font-size: 1.1rem; }
+}
+</style>
+
+<ul class="ab-list">
+
+  <li class="ab-item">
+    <a class="ab-cover" href="https://www.equitat.org/app/uploads/2026/05/Abandonament_escolar_secundaria140526.pdf" target="_blank" rel="noopener">
+      <img src="coberta-secundaria.png" alt="Coberta de L'abandonament escolar a secundària" loading="lazy">
+    </a>
+    <div>
+      <div class="ab-year">2026</div>
+      <h2 class="ab-title"><a href="https://www.equitat.org/app/uploads/2026/05/Abandonament_escolar_secundaria140526.pdf" target="_blank" rel="noopener">L'abandonament escolar a secundària. Radiografia d'un estancament</a></h2>
+      <div class="ab-authors">Adrián Zancajo i Carlos Bueno</div>
+      <div class="ab-venue">Equitat.org</div>
+      <a class="ab-pdf" href="https://www.equitat.org/app/uploads/2026/05/Abandonament_escolar_secundaria140526.pdf" target="_blank" rel="noopener">Descarrega</a>
+    </div>
+  </li>
+
+  <li class="ab-item">
+    <a class="ab-cover" href="https://fundaciobofill.cat/uploads/docs/a/k/2/nbn-abandonamentbatxcicleformatius_061124.pdf" target="_blank" rel="noopener">
+      <img src="coberta-batxillerat-cfgm.png" alt="Coberta de L'abandonament al batxillerat i als cicles formatius de grau mitjà" loading="lazy">
+    </a>
+    <div>
+      <div class="ab-year">2024</div>
+      <h2 class="ab-title"><a href="https://fundaciobofill.cat/uploads/docs/a/k/2/nbn-abandonamentbatxcicleformatius_061124.pdf" target="_blank" rel="noopener">L'abandonament al batxillerat i als cicles formatius de grau mitjà</a></h2>
+      <div class="ab-authors">Adrián Zancajo i Carlos Bueno</div>
+      <div class="ab-venue">Fundació Bofill, Barcelona</div>
+      <a class="ab-pdf" href="https://fundaciobofill.cat/uploads/docs/a/k/2/nbn-abandonamentbatxcicleformatius_061124.pdf" target="_blank" rel="noopener">Descarrega</a>
+    </div>
+  </li>
+
+  <li class="ab-item">
+    <a class="ab-cover" href="https://fundaciobofill.cat/uploads/docs/w/b/l/15d-abandonament_zancajobueno020523.pdf" target="_blank" rel="noopener">
+      <img src="coberta-4t-eso.png" alt="Coberta de L'abandonament a 4t d'ESO" loading="lazy">
+    </a>
+    <div>
+      <div class="ab-year">2023</div>
+      <h2 class="ab-title"><a href="https://fundaciobofill.cat/uploads/docs/w/b/l/15d-abandonament_zancajobueno020523.pdf" target="_blank" rel="noopener">L'abandonament a 4t d'ESO: les desigualtats en la transició a l'educació postobligatòria</a></h2>
+      <div class="ab-authors">Adrián Zancajo i Carlos Bueno</div>
+      <div class="ab-venue">Fundació Bofill, Informes Breus 74, Barcelona</div>
+      <a class="ab-pdf" href="https://fundaciobofill.cat/uploads/docs/w/b/l/15d-abandonament_zancajobueno020523.pdf" target="_blank" rel="noopener">Descarrega</a>
+    </div>
+  </li>
+
+</ul>
+```
