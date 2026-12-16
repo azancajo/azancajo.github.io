@@ -185,7 +185,12 @@ format:
   <h2 class="out-section-header"><i class="bi bi-mic-fill"></i> Interviews and media appearances</h2>
   <ul class="out-list">
 
-<li class="out-item">
+    <li class="out-item">
+      <div><a class="out-title-link" href="files/elperiodico-2026-12-16-grupos-nivel.pdf" target="_blank">En los grupos de nivel bajo, el alumnado inmigrante está sobrerrepresentado</a></div>
+      <div class="out-meta">El Periódico · December 16, 2026</div>
+    </li>
+
+    <li class="out-item">
       <div><a class="out-title-link" href="https://www.diaridetarragona.com/tarragona/254428/alumnos-estudian-cerca-casa-reforma-mapa-escolar-tarragona.html">Más alumnos estudian cerca de casa tras la reforma del mapa escolar en Tarragona</a></div>
       <div class="out-meta">Diari de Tarragona · March 12, 2026</div>
     </li>
